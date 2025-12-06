@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Article</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #222;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    .container {
+      display: flex;
+      padding: 20px;
+      gap: 20px;
+    }
+
+    article {
+      flex: 3;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    article h2 {
+      color: #444;
+    }
+
+    article p {
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+
+    .author {
+      font-size: 0.9em;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    aside {
+      flex: 1;
+      background: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    aside h3 {
+      margin-top: 0;
+      color: #444;
+    }
+
+    aside ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    aside ul li {
+      margin-bottom: 10px;
+    }
+
+    aside ul li a {
+      text-decoration: none;
+      color: #0077cc;
+    }
+
+    aside ul li a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📰 Daily Times</h1>
+  </header>
+
+  <div class="container">
+    <article>
+      <h2>Breaking News: AI Changing the World</h2>
+      <p class="author">By John Doe | September 15, 2025</p>
+      <p>
+        Artificial Intelligence (AI) is transforming industries across the globe. 
+        From healthcare to finance, AI applications are making processes more efficient 
+        and predictions more accurate.
+      </p>
+      <p>
+        Experts believe that the next decade will see exponential growth in AI technologies, 
+        leading to smarter cities, improved education, and better medical diagnosis systems.
+      </p>
+      <p>
+        While the opportunities are immense, experts also caution about ethical concerns, 
+        data privacy, and job displacement. Governments and companies are urged to work together 
+        for a balanced future.
+      </p>
+    </article>
+
+    <aside>
+      <h3>More Headlines</h3>
+      <ul>
+        <li><a href="#">Tech Giants Invest in AI Startups</a></li>
+        <li><a href="#">Electric Cars: The Future of Transport</a></li>
+        <li><a href="#">Global Warming: Urgent Call for Action</a></li>
+        <li><a href="#">SpaceX Plans Next Mars Mission</a></li>
+      </ul>
+    </aside>
+  </div>
+</body>
+</html>

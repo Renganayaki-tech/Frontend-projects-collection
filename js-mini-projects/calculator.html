@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #f4f4f4;
+        }
+
+        .calculator {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        #display {
+            width: 100%;
+            height: 50px;
+            text-align: right;
+            margin-bottom: 10px;
+            padding: 10px;
+            font-size: 1.5em;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 60px;
+            height: 60px;
+            margin: 5px;
+            font-size: 1.2em;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .btn-operator {
+            background: #007bff;
+            color: #fff;
+        }
+
+        .btn-equal {
+            background: #28a745;
+            color: #fff;
+        }
+
+        .btn-clear {
+            background: #dc3545;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <!-- Concepts Covered:
+
+    Functions
+
+    Event listeners
+
+    innerText / value
+
+    Basic arithmetic operations -->
+    <div class="calculator">
+        <input type="text" id="display" disabled>
+        <div>
+            <button class="btn-num">7</button>
+            <button class="btn-num">8</button>
+            <button class="btn-num">9</button>
+            <button class="btn-operator">/</button>
+        </div>
+        <div>
+            <button class="btn-num">4</button>
+            <button class="btn-num">5</button>
+            <button class="btn-num">6</button>
+            <button class="btn-operator">*</button>
+        </div>
+        <div>
+            <button class="btn-num">1</button>
+            <button class="btn-num">2</button>
+            <button class="btn-num">3</button>
+            <button class="btn-operator">-</button>
+        </div>
+        <div>
+            <button class="btn-num">0</button>
+            <button class="btn-clear">C</button>
+            <button class="btn-equal">=</button>
+            <button class="btn-operator">+</button>
+        </div>
+    </div>
+
+    <script>
+        const display = document.getElementById("display");
+        let currentInput = "";
+
+        const nums = document.querySelectorAll(".btn-num");
+        const operators = document.querySelectorAll(".btn-operator");
+        const equal = document.querySelector(".btn-equal");
+        const clear = document.querySelector(".btn-clear");
+
+        nums.forEach(btn => {
+            btn.addEventListener("click", () => {
+                currentInput += btn.innerText;
+                display.value = currentInput;
+            });
+        });
+
+        operators.forEach(op => {
+            op.addEventListener("click", () => {
+                currentInput += ` ${op.innerText} `;
+                display.value = currentInput;
+            });
+        });
+
+        equal.addEventListener("click", () => {
+            try {
+                display.value = eval(currentInput);
+                currentInput = display.value;
+            } catch {
+                display.value = "Error";
+                currentInput = "";
+            }
+        });
+
+        clear.addEventListener("click", () => {
+            currentInput = "";
+            display.value = "";
+        });
+    </script>
+
+</body>
+
+</html>

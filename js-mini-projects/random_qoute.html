@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Quote Generator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 100px 20px;
+            background: #f4f4f4;
+        }
+
+        #quoteBox {
+            font-size: 1.5em;
+            margin: 30px 0;
+            color: #333;
+            min-height: 60px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 1em;
+            cursor: pointer;
+            background: #007bff;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Concepts Covered:
+
+Arrays
+
+Functions
+
+Math.random()
+
+DOM manipulation (innerText) -->
+    <h1>Random Quote Generator</h1>
+    <div id="quoteBox">Click the button to generate a quote!</div>
+    <button id="newQuoteBtn">New Quote</button>
+
+    <script>
+        const quotes = [
+            "The best way to get started is to quit talking and begin doing.",
+            "Don’t let yesterday take up too much of today.",
+            "It’s not whether you get knocked down, it’s whether you get up.",
+            "If you are working on something exciting, it will keep you motivated.",
+            "Success is not in what you have, but who you are."
+        ];
+
+        const quoteBox = document.getElementById('quoteBox');
+        const newQuoteBtn = document.getElementById('newQuoteBtn');
+
+        function getRandomQuote() {
+            const randomIndex = Math.floor(Math.random() * quotes.length);
+            return quotes[randomIndex];
+        }
+
+        newQuoteBtn.addEventListener('click', () => {
+            quoteBox.innerText = getRandomQuote();
+        });
+    </script>
+
+</body>
+
+</html>

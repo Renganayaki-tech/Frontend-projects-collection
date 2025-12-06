@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduLearn - Online Learning</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      background: #f9f9ff;
+      color: #333;
+    }
+
+    header {
+      background: #4a47a3;
+      color: #fff;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin: 15px 0;
+    }
+
+    .btn {
+      background: #ff6600;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #e65c00;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #222;
+    }
+
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 15px;
+      color: #4a47a3;
+    }
+
+    .card p {
+      margin: 0 15px 15px;
+      font-size: 0.9em;
+      color: #555;
+    }
+
+    footer {
+      text-align: center;
+      background: #4a47a3;
+      color: #fff;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>EduLearn</h1>
+    <p>Learn Anytime, Anywhere with Top Instructors</p>
+    <a href="#courses" class="btn">Explore Courses</a>
+  </header>
+
+  <div class="container" id="courses">
+    <h2>Popular Courses</h2>
+    <div class="courses">
+      <div class="card">
+        <img src="https://via.placeholder.com/400x200" alt="Web Development">
+        <h3>Web Development</h3>
+        <p>Master HTML, CSS, JavaScript, and build amazing websites.</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/400x200" alt="Data Science">
+        <h3>Data Science</h3>
+        <p>Learn Python, Machine Learning, and data visualization techniques.</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/400x200" alt="Graphic Design">
+        <h3>Graphic Design</h3>
+        <p>Unleash your creativity with Photoshop, Illustrator, and more.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 EduLearn | Empowering Education Online</p>
+  </footer>
+</body>
+</html>

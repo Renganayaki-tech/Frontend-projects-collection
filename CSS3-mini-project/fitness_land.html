@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitLife Gym</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      color: #333;
+    }
+
+    header {
+      background: url("https://via.placeholder.com/1600x500") no-repeat center/cover;
+      height: 70vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+      text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin: 15px 0;
+      text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.6);
+    }
+
+    .btn {
+      background: #ff3300;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #cc2900;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #222;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-top: 10px;
+      color: #ff3300;
+    }
+
+    .card p {
+      font-size: 0.9em;
+      color: #555;
+    }
+
+    footer {
+      text-align: center;
+      background: #222;
+      color: #fff;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>FitLife Gym</h1>
+    <p>Transform your body, transform your life</p>
+    <a href="#features" class="btn">Join Now</a>
+  </header>
+
+  <div class="container" id="features">
+    <h2>Why Choose Us?</h2>
+    <div class="features">
+      <div class="card">
+        <h3>💪 Personal Training</h3>
+        <p>One-on-one sessions with expert trainers to help you achieve your goals.</p>
+      </div>
+      <div class="card">
+        <h3>🥗 Nutrition Plans</h3>
+        <p>Customized diet plans to keep you healthy and energized.</p>
+      </div>
+      <div class="card">
+        <h3>🏋️ Modern Equipment</h3>
+        <p>State-of-the-art machines and tools for the best workout experience.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 FitLife Gym | All Rights Reserved</p>
+  </footer>
+</body>
+
+</html>

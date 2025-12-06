@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 1.2em;
+            margin: 10px;
+            cursor: pointer;
+        }
+
+        #count {
+            font-size: 2em;
+            margin: 20px 0;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Counter App</h1>
+    <span id="count">0</span>
+    <div>
+        <button id="decrement">-</button>
+        <button id="increment">+</button>
+        <button id="reset">Reset</button>
+    </div>
+
+    <!-- Concepts Covered:
+
+    let/const variables
+
+    DOM selection (getElementById)
+
+    Click events
+
+    Increment / Decrement logic -->
+
+    <script>
+        let count = 0;
+
+        const countEl = document.getElementById("count");
+        const incrementBtn = document.getElementById("increment");
+        const decrementBtn = document.getElementById("decrement");
+        const resetBtn = document.getElementById("reset");
+
+        incrementBtn.addEventListener("click", () => {
+            count++;
+            countEl.innerText = count;
+        });
+
+        decrementBtn.addEventListener("click", () => {
+            count--;
+            countEl.innerText = count;
+        });
+
+        resetBtn.addEventListener("click", () => {
+            count = 0;
+            countEl.innerText = count;
+        });
+    </script>
+</body>
+
+</html>

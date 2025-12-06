@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+</body>
+<script>
+    let tasks = [];
+    let running = true;
+
+    while (running) {
+        let choice = prompt(
+            "To-Do List Menu:\n" +
+            "1. Add Task\n" +
+            "2. View Tasks\n" +
+            "3. Delete Task\n" +
+            "4. Exit\n\n" +
+            "Enter your choice (1-4):"
+        );
+
+        if (choice == "1") {
+            let newTask = prompt("Enter a task:");
+            tasks.push(newTask);
+            alert("Task added!");
+        }
+
+        else if (choice == "2") {
+            if (tasks.length === 0) {
+                alert("No tasks available.");
+            } else {
+                let list = "Your Tasks:\n";
+                for (let i = 0; i < tasks.length; i++) {
+                    list += `${i + 1}. ${tasks[i]}\n`;
+                }
+                alert(list);
+            }
+        }
+
+        else if (choice == "3") {
+            let index = prompt("Enter task number to delete:");
+            index = Number(index) - 1;
+
+            if (index >= 0 && index < tasks.length) {
+                tasks.splice(index, 1);
+                alert("Task deleted!");
+            } else {
+                alert("Invalid task number!");
+            }
+        }
+
+        else if (choice == "4") {
+            running = false;
+            alert("Exiting To-Do List. Goodbye! 👋");
+        }
+
+        else {
+            alert("Invalid choice. Try again.");
+        }
+    }
+
+</script>
+
+</html>

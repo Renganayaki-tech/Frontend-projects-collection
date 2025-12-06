@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Explorer</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f9ff;
+      color: #333;
+    }
+
+    header {
+      background: url('https://via.placeholder.com/1600x500') no-repeat center center/cover;
+      height: 60vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin: 10px 0 20px;
+      text-shadow: 1px 1px 6px rgba(0,0,0,0.6);
+    }
+
+    .btn {
+      background: #ff6600;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #e65c00;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #444;
+    }
+
+    .destinations {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card h3 {
+      margin: 10px;
+      color: #333;
+    }
+
+    .card p {
+      margin: 0 10px 15px;
+      font-size: 0.9em;
+      color: #555;
+    }
+
+    footer {
+      text-align: center;
+      background: #333;
+      color: #fff;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Explore The World</h1>
+    <p>Your adventure starts here</p>
+    <a href="#destinations" class="btn">Discover Now</a>
+  </header>
+
+  <div class="container" id="destinations">
+    <h2>Popular Destinations</h2>
+    <div class="destinations">
+      <div class="card">
+        <img src="https://via.placeholder.com/400x250" alt="Paris">
+        <h3>Paris</h3>
+        <p>The city of lights and love, famous for the Eiffel Tower.</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/400x250" alt="Maldives">
+        <h3>Maldives</h3>
+        <p>Crystal clear beaches, luxury resorts, and tropical vibes.</p>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/400x250" alt="Tokyo">
+        <h3>Tokyo</h3>
+        <p>A perfect blend of modern skyscrapers and traditional temples.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Travel Explorer | All Rights Reserved</p>
+  </footer>
+</body>
+</html>

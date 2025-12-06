@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Menu</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f3eb;
+      color: #333;
+    }
+
+    header {
+      background: #8b0000;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    .menu-container {
+      max-width: 900px;
+      margin: 20px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      border-bottom: 2px solid #8b0000;
+      padding-bottom: 5px;
+      margin-top: 20px;
+      color: #8b0000;
+    }
+
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      margin: 10px 0;
+      padding: 8px 0;
+      border-bottom: 1px dotted #ccc;
+    }
+
+    .menu-item:last-child {
+      border-bottom: none;
+    }
+
+    .item-name {
+      font-weight: bold;
+    }
+
+    .price {
+      color: #8b0000;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      background: #8b0000;
+      color: #fff;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🍽️ The Foodie's Corner</h1>
+    <p>Delicious meals, made with love</p>
+  </header>
+
+  <div class="menu-container">
+    <h2>Starters</h2>
+    <div class="menu-item">
+      <span class="item-name">Tomato Soup</span>
+      <span class="price">₹120</span>
+    </div>
+    <div class="menu-item">
+      <span class="item-name">Spring Rolls</span>
+      <span class="price">₹150</span>
+    </div>
+
+    <h2>Main Course</h2>
+    <div class="menu-item">
+      <span class="item-name">Paneer Butter Masala</span>
+      <span class="price">₹250</span>
+    </div>
+    <div class="menu-item">
+      <span class="item-name">Chicken Biryani</span>
+      <span class="price">₹280</span>
+    </div>
+    <div class="menu-item">
+      <span class="item-name">Veg Pulao</span>
+      <span class="price">₹200</span>
+    </div>
+
+    <h2>Desserts</h2>
+    <div class="menu-item">
+      <span class="item-name">Gulab Jamun</span>
+      <span class="price">₹100</span>
+    </div>
+    <div class="menu-item">
+      <span class="item-name">Ice Cream</span>
+      <span class="price">₹120</span>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 The Foodie's Corner | All Rights Reserved</p>
+  </footer>
+</body>
+</html>

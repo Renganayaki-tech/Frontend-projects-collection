@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        margin: 0;  
+        /* removes browser  default space margin */
+        font-family: Arial;
+
+    }
+    nav{
+        position: sticky;
+        top: 0;
+        background: #222;
+        color: white;
+        padding: 12px  20px;
+    }
+    nav a{
+         color: white;
+         margin-right: 15px;
+         text-decoration: none;
+    }
+    nav a:hover{
+        color: gold;
+
+    }
+    section{
+        height: 60px;
+        padding: 20px;
+    }
+    section:nth-child(even){
+        background: #f4f4f4;
+    }
+
+</style>
+<body>
+    <!-- navbar -->
+     <nav>
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+     </nav>
+     <!-- long content to scroll -->
+     <section>Section 1 content</section>
+     <section>Section 2 content</section>
+     <section>Section 3 content</section>
+     <section>Section 4 content</section>
+     <section>Section 5 content</section>
+    
+</body>
+</html>
